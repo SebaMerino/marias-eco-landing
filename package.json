@@ -1,0 +1,27 @@
+{
+  "name": "marias-eco-landing",
+  "version": "1.0.0",
+  "description": "MariasEco con sass",
+  "main": "index.html",
+  "scripts": {
+    "build-css": "sass --load-path=scss scss/main.scss css/formato.css",
+    "watch-css": "nodemon -e scss -x \"npm run build-css\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SebaMerino/marias-eco-landing.git"
+  },
+  "keywords": [
+    "developer"
+  ],
+  "author": "Sebastian Merino",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/SebaMerino/marias-eco-landing/issues"
+  },
+  "homepage": "https://github.com/SebaMerino/marias-eco-landing#readme",
+  "devDependencies": {
+    "sass": "^1.77.0",
+    "nodemon": "^2.0.20"
+  }
+}
